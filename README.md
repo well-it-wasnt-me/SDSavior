@@ -1,4 +1,7 @@
 # sdsavior
+
+[![ClickPy Total Download Stat](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fclickpy.clickhouse.com%2Fpackages%3Fquery%3Dsdsavior&query=%24.response%5B0%5D.c&label=Downloads&style=for-the-badge&color=blue&cacheSeconds=300)](https://clickpy.clickhouse.com/dashboard/sdsavior)
+
 Most likely i have re-invented the wheel here. But i was to lazy to find something like this. 
 So, here you go...
 
